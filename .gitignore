@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# macOS
+.DS_Store
+
+# Generated outputs (can be regenerated)
+reviews.json
+*.json
+!sample_output.json
+
+# Other
+.mypy_cache/
+.pytest_cache/
